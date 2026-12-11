@@ -1,0 +1,108 @@
+.publication-list {
+  margin: 1.4rem 0 2rem;
+}
+
+.publication-card {
+  display: grid;
+  grid-template-columns: minmax(230px, 32%) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.6rem;
+  margin: 0 0 2rem;
+}
+
+.publication-figure {
+  display: block;
+  overflow: hidden;
+  padding: .45rem;
+  border: 1px solid #dedede;
+  border-radius: 7px;
+  background: #fff;
+  line-height: 0;
+}
+
+.publication-thumbnail {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2335 / 985;
+}
+
+.page__content .publication-title {
+  margin: 0 0 .6rem;
+  padding: 0;
+  border: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.14em;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.publication-title a,
+.publication-links a {
+  color: #2455a7;
+  text-decoration: none;
+}
+
+.publication-title a:hover,
+.publication-links a:hover {
+  text-decoration: underline;
+}
+
+.page__content .publication-authors,
+.page__content .publication-venue,
+.page__content .publication-links {
+  margin: 0 0 .5rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1em;
+  line-height: 1.5;
+}
+
+.publication-authors strong {
+  color: #111;
+  font-weight: 700;
+}
+
+.publication-authors sup {
+  margin-left: 1px;
+  font-size: .7em;
+}
+
+.publication-venue {
+  color: #555;
+}
+
+.publication-venue em {
+  font-weight: 600;
+}
+
+.publication-links {
+  padding-top: .25rem;
+}
+
+.publication-separator {
+  margin: 0 .25rem;
+  color: #888;
+}
+
+.page__content .publication-notes {
+  margin: .65rem 0 0;
+  color: #666;
+  font-size: .78em;
+  line-height: 1.5;
+}
+
+@media (max-width: 760px) {
+  .publication-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .publication-figure {
+    width: 100%;
+    max-width: 440px;
+  }
+
+  .page__content .publication-notes {
+    font-size: .85em;
+  }
+}

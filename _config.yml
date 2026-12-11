@@ -65,6 +65,10 @@ include:
   - _pages
   - files
 exclude:
+  - scripts
+  - run_server.sh
+  - run_server.bat
+  - Gemfile.lock
   - docs
   - google_scholar_crawler
   - "*.sublime-project"
@@ -169,3 +173,7 @@ compress_html:
   clippings: all
   ignore:
     envs: development
+
+# Production domain
+url: "https://iyuhang.tech"
+baseurl: ""

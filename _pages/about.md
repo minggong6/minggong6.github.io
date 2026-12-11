@@ -34,3 +34,9 @@ Hi，我是Yuhang，<a href="https://www.hust.edu.cn/"><img class="svg" src="/im
 - 2026.07-至今，[上海创智学院](https://www.sii.edu.cn/) 访问学生，导师：[张翰博 助理教授](https://zhanghanbo.github.io/) Studying
 - *2026.03 - 至今*, MAIR GROUP, 导师：[马志远 副教授](https://mazhiyuan2002.github.io/)
 - *2025.10 - 2026.02*, [DianRobot 实验室](https://dianrobot.github.io/), 华中科技大学，导师：黑晓军 副教授
+
+<span class='anchor' id='publications'></span>
+
+# 论文 / Publications
+
+{% include publications.html %}

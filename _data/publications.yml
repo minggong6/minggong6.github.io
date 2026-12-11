@@ -1,0 +1,23 @@
+- title: "Expert-Inversion Priors: Where Frozen Flow-Matching Policies Should Begin"
+  year: 2026
+  venue: "arXiv preprint"
+  image: "/images/publications/expert-inversion-priors.png"
+  image_alt: "Expert-Inversion Prior framework: expert inversion dataset, observation-conditioned prior learning, and inference with a frozen flow-matching policy."
+  authors:
+    - name: "Haorun Jia"
+      mark: "*"
+    - name: "Yiming Feng"
+      mark: "*"
+    - name: "Yuhang Su"
+      mark: "†"
+      self: true
+    - name: "Yu Liu"
+    - name: "Jianjun Li"
+    - name: "Zhiyuan Ma"
+      mark: "‡"
+  notes: "* Equal contribution · † Project lead · ‡ Corresponding author"
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2612.14764"
+    - label: "PDF"
+      url: "https://arxiv.org/pdf/2612.14764"
