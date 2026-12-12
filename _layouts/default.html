@@ -3,7 +3,7 @@ layout: compress
 ---
 
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="{{ page.lang | default: 'zh-CN' }}" class="no-js">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
@@ -32,13 +32,22 @@ layout: compress
 <div class="footer_site">
 <hr/>
 <div class="footer_copyright">
+{% if page.lang == 'en' %}
+  © 2022 HUST · Jian Tang | Based on the
+  <a class="page_a" href="https://github.com/RayeRen/acad-homepage.github.io">acad</a> template
+{% else %}
   © 2022 华中大 · 唐健 | 基于&nbsp
   <a class="page_a"  href="https://github.com/RayeRen/acad-homepage.github.io">
   acad
   </a>&nbsp模板
+{% endif %}
 </div>
 <div class="footer_copyright">
+{% if page.lang == 'en' %}
+  Other links: <a class="page_a" href="/hust-course/">HUST Course Registration Helper (Chinese)</a> · <a class="page_a" href="/blog/">My Blog (Chinese)</a>
+{% else %}
   一些其他的链接：<a class="page_a" href="/hust-course/">华科抢课小助手（我做的小工具）</a> · <a class="page_a" href="/blog/">一些我的Blog</a>
+{% endif %}
 </div>
 </div>
   </body>

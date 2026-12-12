@@ -8,3 +8,13 @@ main:
 
   - title: "Blog"
     url: "/blog/"
+
+en:
+  - title: "About"
+    url: "/en/#about-me"
+  - title: "Education"
+    url: "/en/#education"
+  - title: "Experience"
+    url: "/en/#experience"
+  - title: "Publications"
+    url: "/en/#publications"

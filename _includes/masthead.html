@@ -5,13 +5,14 @@
         <button><div class="navicon"></div></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item">
-            <a href="https://minggong6.github.io/" target="_self">
-              <img class="svg" src="/images/en.svg" width="20pt"> 
-              English
+            <a href="{% if page.lang == 'en' %}{{ '/' | relative_url }}{% else %}{{ '/en/' | relative_url }}{% endif %}" target="_self" hreflang="{% if page.lang == 'en' %}zh-CN{% else %}en{% endif %}">
+              <img class="svg" src="/images/en.svg" width="20pt" alt="">
+              {% if page.lang == 'en' %}中文{% else %}English{% endif %}
             </a>
           </li>
-          {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+          {% if page.lang == 'en' %}{% assign navigation_links = site.data.navigation.en %}{% else %}{% assign navigation_links = site.data.navigation.main %}{% endif %}
+          {% for link in navigation_links %}
+            <li class="masthead__menu-item"><a href="{{ link.url | relative_url }}" target="_self">{{ link.title }}</a></li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>
