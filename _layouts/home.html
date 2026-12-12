@@ -1,0 +1,123 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <meta name="description" content="{{ page.excerpt | escape }}">
+  <meta name="google-site-verification" content="fQZQD0EwLaSOrp3EbALt2rjxHEY9pUvWuh1fS96xgNk">
+  <meta property="og:image" content="{{ '/images/wuhan-day.webp' | absolute_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/black-hole-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/black-hole-16.png">
+  <link rel="apple-touch-icon" href="/images/black-hole-180.png">
+  <link rel="manifest" href="/images/site.webmanifest">
+  <script>
+    try {
+      if (localStorage.getItem('yuhang-theme') === 'night') document.documentElement.dataset.theme = 'night';
+    } catch {}
+  </script>
+  <link rel="preload" href="/assets/fonts/english/pixelify-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <script defer src="{{ '/assets/js/home.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  {% if site.google_analytics_id %}{% include analytics.html %}{% endif %}
+</head>
+<body id="top">
+  {% include home-icons.html %}
+  <header class="sky">
+    <div class="landscape">
+      <button type="button" class="character robot" aria-label="{{ page.hello }}" data-replies="{{ page.replies | jsonify | escape }}" hidden></button>
+      <button type="button" class="character cat" aria-label="{{ page.cat }}" hidden></button>
+      <span class="speech" aria-live="polite"></span>
+    </div>
+    <div class="wrap">
+      <div class="bar">
+        <a class="brand" href="#top"><svg aria-hidden="true"><use href="#planet"/></svg>Yuhang</a>
+        <nav id="links" aria-label="{{ page.menu }}">
+          <a href="#top" aria-current="location">{{ page.nav[0] }}</a>
+          <a href="#background">{{ page.nav[1] }}</a>
+          <a href="#publications">{{ page.nav[2] }}</a>
+          <a href="/blog/">{{ page.nav[3] }}<svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+        </nav>
+        <div class="controls">
+          <a href="{{ page.other }}" hreflang="{% if page.lang == 'en' %}zh-CN{% else %}en{% endif %}" class="language"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg>{{ page.language }}</a>
+          <button id="theme" aria-label="{{ page.theme }}" title="{{ page.theme }}" hidden><svg class="icon moon" aria-hidden="true"><use href="#moon"/></svg><svg class="icon sun" aria-hidden="true"><use href="#sun"/></svg></button>
+          <button id="menu" aria-label="{{ page.menu }}" aria-expanded="false" aria-controls="links" hidden><svg class="icon" aria-hidden="true"><use href="#bars"/></svg></button>
+        </div>
+      </div>
+      <div class="intro">
+        <h1>{{ page.greeting }}<svg class="wave" aria-hidden="true"><use href="#wave"/></svg></h1>
+        <p>{{ page.intro }}<br>{{ page.interests }}</p>
+        <div class="contact">
+          <a class="mail" href="mailto:{{ site.author.email }}"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>{{ page.mail }}</a>
+          <a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener"><span class="brand-icon" aria-hidden="true">&#xf09b;</span>GitHub</a>
+          <a href="{{ site.author.researchgate }}" target="_blank" rel="noopener"><span class="brand-icon" aria-hidden="true">&#xf4f8;</span>ResearchGate</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="about-me" class="bio">
+      <figure>
+        <img src="{{ site.author.avatar | relative_url }}" alt="{{ page.title }}" width="512" height="512">
+        <figcaption>Yuhang Su <svg aria-hidden="true"><use href="#heart"/></svg></figcaption>
+      </figure>
+      <div class="bio-text">
+        <h2><svg aria-hidden="true"><use href="#sprout"/></svg>{{ page.about }}</h2>
+        {{ content }}
+        <ul class="topics" id="research-interests">
+          {% assign icons = 'eye,world,bot' | split: ',' %}
+          {% for topic in page.topics %}
+          <li><svg aria-hidden="true"><use href="#{{ icons[forloop.index0] }}"/></svg>{{ topic }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <div class="background" id="background">
+      <section id="education">
+        <h2 id="-xl"><svg aria-hidden="true"><use href="#cap"/></svg>{{ page.education }}</h2>
+        <div class="entry">
+          <time>2024.06 – {{ page.ongoing }}</time>
+          <h3><a href="https://www.hust.edu.cn/">{{ page.university }}</a></h3>
+          <p><a href="https://eic.hust.edu.cn/">{{ page.school }}</a></p>
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>{{ page.location }}</p>
+        </div>
+      </section>
+      <section id="experience">
+        <h2 id="project-experience"><svg aria-hidden="true"><use href="#case"/></svg>{{ page.experience }}</h2>
+        <div class="entry">
+          <time>2026.07 – {{ page.ongoing }}</time>
+          <h3><a href="https://www.sii.edu.cn/">{{ page.institute }}</a> · {{ page.visiting }}</h3>
+          <p>{{ page.advisor }} · <a href="https://zhanghanbo.github.io/">{{ page.hanbo }}</a></p>
+        </div>
+        <div class="entry">
+          <time>2026.03 – {{ page.ongoing }}</time>
+          <h3>MAIR Group</h3>
+          <p>{{ page.advisor }} · <a href="https://mazhiyuan2002.github.io/">{{ page.zhiyuan }}</a></p>
+        </div>
+        <div class="entry">
+          <time>2025.10 – 2026.02</time>
+          <h3><a href="https://dianrobot.github.io/">{{ page.lab }}</a> · HUST</h3>
+          <p>{{ page.advisor }} · {{ page.xiaojun }}</p>
+        </div>
+      </section>
+    </div>
+    <section id="publications">
+      <h2><svg aria-hidden="true"><use href="#book"/></svg>{{ page.papers }}</h2>
+      {% include publications.html %}
+    </section>
+  </main>
+  <footer class="wrap">
+    <div>
+      <a href="/blog/">{{ page.blog }} ↗</a>
+      <a href="/hust-course/">{{ page.course }} ↗</a>
+    </div>
+    <a href="#top" class="back">{{ page.top }} ↑</a>
+    <small>© {{ site.time | date: '%Y' }} Yuhang Su · {% if page.lang == 'en' %}Based on Jian Tang’s{% else %}基于唐健的{% endif %} <a href="https://github.com/RayeRen/acad-homepage.github.io">acad</a> {% if page.lang == 'en' %}template{% else %}模板{% endif %}</small>
+  </footer>
+</body>
+</html>
