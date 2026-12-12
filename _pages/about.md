@@ -1,12 +1,12 @@
 ---
 layout: home
-permalink: /
+permalink: /zh/
 lang: zh-CN
 title: "苏宇航"
 excerpt: "华中科技大学电子信息与通信学院本科生，研究视觉语言动作模型、世界动作模型与真实机器人。"
 nav: [主页, 学历与经历, 论文, 博客]
 language: English
-other: /en/
+other: /
 greeting: "Hi, I'm Yuhang"
 intro: "我是苏宇航，华中科技大学电子信息与通信学院大三学生。"
 interests: "研究具身智能，偶尔写写博客。"

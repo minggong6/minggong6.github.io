@@ -1,13 +1,13 @@
 ---
 layout: home
-permalink: /en/
+permalink: /
 lang: en
 author: en
 title: "Yuhang Su"
 excerpt: "Yuhang Su is an undergraduate at Huazhong University of Science and Technology studying vision-language-action models, world action models, and real-world robotics."
 nav: [Home, Background, Publications, Blog]
 language: 中文
-other: /
+other: /zh/
 greeting: "Hi, I'm Yuhang"
 intro: "I'm Yuhang Su, a third-year student at HUST."
 interests: "I study embodied AI and blog about it."

@@ -32,9 +32,10 @@
 <meta property="og:locale" content="{% if page.lang == 'en' %}en_US{% else %}zh_CN{% endif %}">
 <meta property="og:site_name" content="{% if page.lang == 'en' %}Yuhang Su{% else %}{{ site.title }}{% endif %}">
 <meta property="og:title" content="{% if page.lang == 'en' %}Yuhang Su | Personal Homepage{% else %}{{ site.title }}{% endif %}">
-{% if page.url == '/' or page.lang == 'en' %}
-<link rel="alternate" hreflang="zh-CN" href="{{ '/' | absolute_url }}">
-<link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}">
+{% if page.layout == 'home' %}
+<link rel="alternate" hreflang="zh-CN" href="{{ '/zh/' | absolute_url }}">
+<link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
 {% endif %}
 
 {% if seo_url %}

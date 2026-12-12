@@ -5,7 +5,7 @@
         <button><div class="navicon"></div></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item">
-            <a href="{% if page.lang == 'en' %}{{ '/' | relative_url }}{% else %}{{ '/en/' | relative_url }}{% endif %}" target="_self" hreflang="{% if page.lang == 'en' %}zh-CN{% else %}en{% endif %}">
+            <a href="{% if page.lang == 'en' %}{{ '/zh/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" target="_self" hreflang="{% if page.lang == 'en' %}zh-CN{% else %}en{% endif %}">
               <img class="svg" src="/images/en.svg" width="20pt" alt="">
               {% if page.lang == 'en' %}中文{% else %}English{% endif %}
             </a>

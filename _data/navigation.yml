@@ -1,7 +1,7 @@
 # main links links
 main:
   - title: "论文"
-    url: "/#publications"
+    url: "/zh/#publications"
 
   - title: "简介"
     url: "/blog/about"
@@ -11,10 +11,10 @@ main:
 
 en:
   - title: "About"
-    url: "/en/#about-me"
+    url: "/#about-me"
   - title: "Education"
-    url: "/en/#education"
+    url: "/#education"
   - title: "Experience"
-    url: "/en/#experience"
+    url: "/#experience"
   - title: "Publications"
-    url: "/en/#publications"
+    url: "/#publications"
