@@ -14,6 +14,10 @@
   font-display: swap;
 }
 
+html[lang="en"] {
+  font-size: 17px;
+}
+
 html[lang="en"] body,
 html[lang="en"] .page,
 html[lang="en"] .greedy-nav,
