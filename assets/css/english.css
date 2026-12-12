@@ -1,0 +1,33 @@
+@font-face {
+  font-family: "Neucha";
+  src: url("../fonts/english/neucha.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cabin Sketch";
+  src: url("../fonts/english/cabin-sketch.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+html[lang="en"] body,
+html[lang="en"] .page,
+html[lang="en"] .greedy-nav,
+html[lang="en"] .sidebar,
+html[lang="en"] .author__urls,
+html[lang="en"] .page__content .publication-authors,
+html[lang="en"] .page__content .publication-venue,
+html[lang="en"] .page__content .publication-links {
+  font-family: "Neucha", system-ui, sans-serif;
+}
+
+html[lang="en"] :is(h1, h2, h3, h4, h5, h6),
+html[lang="en"] .sidebar .author__name,
+html[lang="en"] .page__content .publication-title {
+  font-family: "Cabin Sketch", system-ui, sans-serif;
+  font-weight: 400;
+}
